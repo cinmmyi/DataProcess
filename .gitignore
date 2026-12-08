@@ -1,0 +1,7 @@
+# Raw Yelp data must be downloaded from Yelp and is not redistributed here
+raw/
+# Generated files
+intermediate/
+processed/
+__pycache__/
+*.pyc
